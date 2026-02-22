@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Anton&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Anton", sans-serif;
+  
+  --color-neon-green: #00FF00;
+  --color-neon-blue: #00F0FF;
+  --color-neon-pink: #FF00FF;
+  --color-brutal-black: #000000;
+  --color-brutal-white: #FFFFFF;
+}
+
+@layer base {
+  body {
+    @apply antialiased bg-brutal-black text-brutal-white;
+  }
+}
+
+@layer components {
+  .neon-border {
+    @apply border border-brutal-white/20 transition-all duration-300;
+  }
+  
+  .neon-border:hover, .neon-border:focus-within {
+    @apply border-neon-green shadow-[0_0_15px_rgba(0,255,0,0.3)];
+  }
+
+  .brutal-card {
+    @apply bg-brutal-black border-2 border-brutal-white p-6 transition-all duration-200;
+  }
+
+  .brutal-card:hover, .brutal-card:focus-within {
+    @apply -translate-y-1 -translate-x-1 shadow-[4px_4px_0_0_#00FF00];
+    outline: none;
+  }
+}

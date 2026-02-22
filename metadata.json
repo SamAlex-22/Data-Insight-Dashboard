@@ -1,0 +1,5 @@
+{
+  "name": "Sales Analytics Dashboard",
+  "description": "An interactive dashboard for visualizing product sales, revenue trends, and payment distributions.",
+  "requestFramePermissions": []
+}
